@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NASA Explorer</title>
+
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>🚀 NASA Explorer</h1>
+
+<form id="searchForm">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Pesquisar..."
+required
+>
+
+<select id="mediaType">
+
+<option value="image">Imagem</option>
+<option value="video">Vídeo</option>
+<option value="audio">Áudio</option>
+
+</select>
+
+<button type="submit">
+Buscar
+</button>
+
+</form>
+
+</header>
+
+<main>
+
+<div id="loading" class="hidden">
+Carregando...
+</div>
+
+<div id="error"></div>
+
+<div id="gallery"></div>
+
+<div id="pagination">
+
+<button id="prevBtn">
+Anterior
+</button>
+
+<span id="pageInfo">
+Página 1
+</span>
+
+<button id="nextBtn">
+Próxima
+</button>
+
+</div>
+
+</main>
+
+<div id="modal" class="modal hidden">
+
+<span id="closeModal">
+×
+</span>
+
+<img id="modalImage" class="hidden">
+
+<video id="modalVideo" class="hidden" controls>
+</video>
+
+</div>
+
+<script src="CSS/js/config.js"></script>
+<script src="CSS/js/nasaService.js"></script>
+<script src="CSS/js/ui.js"></script>
+<script src="CSS/js/app.js"></script>
+
+</body>
+</html>
